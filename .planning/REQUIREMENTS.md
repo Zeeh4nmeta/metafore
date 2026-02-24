@@ -40,7 +40,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **STRC-01**: Simple shared repo structure with `/packages/ui` (design system) and `/apps/[project]` (demo apps)
 - [x] **STRC-02**: Design system importable by any app in the repo via path aliases
 - [ ] **STRC-03**: New demo projects can be scaffolded quickly using shared components
-- [ ] **STRC-04**: Project hosted on GitHub as a remote repository
+- [x] **STRC-04**: Project hosted on GitHub as a remote repository
 
 ### Design System AI Readiness
 
@@ -66,51 +66,53 @@ Deferred to future release. Tracked but not in current roadmap.
 
 ## Out of Scope
 
-| Feature | Reason |
-|---------|--------|
-| Production optimization (bundle splitting, tree shaking, lazy loading) | Demos prioritize fidelity over performance |
-| Server-side rendering | Demos are client-side; SEO irrelevant for stakeholder presentations |
-| Backend/API integration | Demos use mock data; real backends add deployment complexity |
-| Comprehensive testing infrastructure | Demos are visual prototypes; pixel-perfect comparison is the "test" |
-| Complex state management (Redux, Zustand) | Demo state needs are simple; React useState/useContext sufficient |
-| npm package distribution | Component ownership model (copy-paste) is the chosen approach |
-| Multi-framework support (Vue, Angular) | React + Tailwind only |
-| Native mobile apps | Web viewports only for simplicity |
+| Feature                                                                | Reason                                                              |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Production optimization (bundle splitting, tree shaking, lazy loading) | Demos prioritize fidelity over performance                          |
+| Server-side rendering                                                  | Demos are client-side; SEO irrelevant for stakeholder presentations |
+| Backend/API integration                                                | Demos use mock data; real backends add deployment complexity        |
+| Comprehensive testing infrastructure                                   | Demos are visual prototypes; pixel-perfect comparison is the "test" |
+| Complex state management (Redux, Zustand)                              | Demo state needs are simple; React useState/useContext sufficient   |
+| npm package distribution                                               | Component ownership model (copy-paste) is the chosen approach       |
+| Multi-framework support (Vue, Angular)                                 | React + Tailwind only                                               |
+| Native mobile apps                                                     | Web viewports only for simplicity                                   |
 
 ## Traceability
 
-| Requirement | Phase | Status |
-|-------------|-------|--------|
-| TOKN-01 | Phase 2 | Pending |
-| TOKN-02 | Phase 3 | Pending |
-| TOKN-03 | Phase 2 | Pending |
-| TOKN-04 | Phase 2 | Pending |
-| TOKN-05 | Phase 2 | Pending |
-| TOKN-06 | Phase 2 | Pending |
-| COMP-01 | Phase 4 | Pending |
-| COMP-02 | Phase 4 | Pending |
-| COMP-03 | Phase 4 | Pending |
-| COMP-04 | Phase 4 | Pending |
-| COMP-05 | Phase 4 | Pending |
-| COMP-06 | Phase 6 | Pending |
-| RESP-01 | Phase 6 | Pending |
-| RESP-02 | Phase 6 | Pending |
-| DEPL-01 | Phase 7 | Pending |
-| DEPL-02 | Phase 7 | Pending |
-| STRC-01 | Phase 1 | Complete |
-| STRC-02 | Phase 1 | Complete |
-| STRC-03 | Phase 3 | Pending |
-| STRC-04 | Phase 1 | Pending |
-| DSGN-01 | Phase 5 | Pending |
-| DSGN-02 | Phase 5 | Pending |
-| DSGN-03 | Phase 5 | Pending |
-| DSGN-04 | Phase 5 | Pending |
+| Requirement | Phase   | Status   |
+| ----------- | ------- | -------- |
+| TOKN-01     | Phase 2 | Pending  |
+| TOKN-02     | Phase 3 | Pending  |
+| TOKN-03     | Phase 2 | Pending  |
+| TOKN-04     | Phase 2 | Pending  |
+| TOKN-05     | Phase 2 | Pending  |
+| TOKN-06     | Phase 2 | Pending  |
+| COMP-01     | Phase 4 | Pending  |
+| COMP-02     | Phase 4 | Pending  |
+| COMP-03     | Phase 4 | Pending  |
+| COMP-04     | Phase 4 | Pending  |
+| COMP-05     | Phase 4 | Pending  |
+| COMP-06     | Phase 6 | Pending  |
+| RESP-01     | Phase 6 | Pending  |
+| RESP-02     | Phase 6 | Pending  |
+| DEPL-01     | Phase 7 | Pending  |
+| DEPL-02     | Phase 7 | Pending  |
+| STRC-01     | Phase 1 | Complete |
+| STRC-02     | Phase 1 | Complete |
+| STRC-03     | Phase 3 | Pending  |
+| STRC-04     | Phase 1 | Complete |
+| DSGN-01     | Phase 5 | Pending  |
+| DSGN-02     | Phase 5 | Pending  |
+| DSGN-03     | Phase 5 | Pending  |
+| DSGN-04     | Phase 5 | Pending  |
 
 **Coverage:**
+
 - v1 requirements: 24 total
 - Mapped to phases: 24
 - Unmapped: 0 (100% coverage)
 
 ---
-*Requirements defined: 2026-02-24*
-*Last updated: 2026-02-24 after requirements update (added DSGN-01 through DSGN-04)*
+
+_Requirements defined: 2026-02-24_
+_Last updated: 2026-02-24 after requirements update (added DSGN-01 through DSGN-04)_
