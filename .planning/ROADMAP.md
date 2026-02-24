@@ -27,7 +27,11 @@
   3. User can push code to GitHub remote repository and see it tracked
   4. User can run build and dev commands from root that cascade to all packages
 
-**Plans**: TBD
+**Plans:** 2 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Monorepo scaffold + @metafore/ui package with Button component
+- [ ] 01-02-PLAN.md — Next.js demo app + dev tooling + GitHub remote
 
 ---
 
@@ -121,7 +125,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation Setup | 0 | Not started | - |
+| 1. Foundation Setup | 0/2 | Planned | - |
 | 2. Token Infrastructure | 0 | Not started | - |
 | 3. Component Sync | 0 | Not started | - |
 | 4. Core Components | 0 | Not started | - |
@@ -132,4 +136,4 @@
 ---
 
 **Created:** 2026-02-24
-**Last Updated:** 2026-02-24
+**Last Updated:** 2026-02-24 (Phase 1 planned)
