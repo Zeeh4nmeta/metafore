@@ -2,8 +2,8 @@
 
 **Project:** Metafore Design System
 **Goal:** A designer can go from Figma file to live, pixel-perfect web demo that stakeholders can interact with — fast and consistently.
-**Total Requirements:** 20 v1 requirements
-**Phases:** 6
+**Total Requirements:** 24 v1 requirements
+**Phases:** 7
 
 ## Phases
 
@@ -11,8 +11,9 @@
 - [ ] **Phase 2: Token Infrastructure** - Automate Figma token extraction and sync
 - [ ] **Phase 3: Component Sync** - Sync Figma component structure to React
 - [ ] **Phase 4: Core Components** - Build atomic component library
-- [ ] **Phase 5: Responsive & Theming** - Implement responsive design and dark mode
-- [ ] **Phase 6: Deployment & Demo** - Deploy first stakeholder demo
+- [ ] **Phase 5: Design System AI Readiness** - Structure design system for Claude-for-Figma plugin
+- [ ] **Phase 6: Responsive & Theming** - Implement responsive design and dark mode
+- [ ] **Phase 7: Deployment & Demo** - Deploy first stakeholder demo
 
 ## Phase Details
 
@@ -74,9 +75,23 @@
 
 ---
 
-### Phase 5: Responsive & Theming
-**Goal**: All components and layouts work across devices and support light/dark themes
+### Phase 5: Design System AI Readiness
+**Goal**: Figma design system is structured and configured so the Claude-for-Figma plugin generates on-brand designs using Metafore tokens and components
 **Depends on**: Phase 4
+**Requirements**: DSGN-01, DSGN-02, DSGN-03, DSGN-04
+**Success Criteria** (what must be TRUE):
+  1. User can use the Claude-for-Figma plugin and it references Metafore design tokens (colors, typography, spacing) when generating designs
+  2. User can generate a new page design via the plugin and it uses existing Metafore Figma components (Button, Card, etc.)
+  3. User can see Code Connect mappings linking Figma components to @metafore/ui React components — generated designs are immediately implementable
+  4. User can verify plugin-generated designs follow brand guidelines via configured design system rules
+
+**Plans**: TBD
+
+---
+
+### Phase 6: Responsive & Theming
+**Goal**: All components and layouts work across devices and support light/dark themes
+**Depends on**: Phase 5
 **Requirements**: RESP-01, RESP-02, COMP-06
 **Success Criteria** (what must be TRUE):
   1. User can view demo apps on desktop (1366px+), tablet (768px), and mobile (360px) with proper layout
@@ -88,9 +103,9 @@
 
 ---
 
-### Phase 6: Deployment & Demo
+### Phase 7: Deployment & Demo
 **Goal**: First stakeholder demo is deployed and shareable via URL
-**Depends on**: Phase 5
+**Depends on**: Phase 6
 **Requirements**: DEPL-01, DEPL-02
 **Success Criteria** (what must be TRUE):
   1. User can deploy a demo app to Vercel and receive a shareable preview URL
@@ -110,8 +125,9 @@
 | 2. Token Infrastructure | 0 | Not started | - |
 | 3. Component Sync | 0 | Not started | - |
 | 4. Core Components | 0 | Not started | - |
-| 5. Responsive & Theming | 0 | Not started | - |
-| 6. Deployment & Demo | 0 | Not started | - |
+| 5. Design System AI Readiness | 0 | Not started | - |
+| 6. Responsive & Theming | 0 | Not started | - |
+| 7. Deployment & Demo | 0 | Not started | - |
 
 ---
 

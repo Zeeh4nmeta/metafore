@@ -42,6 +42,13 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **STRC-03**: New demo projects can be scaffolded quickly using shared components
 - [ ] **STRC-04**: Project hosted on GitHub as a remote repository
 
+### Design System AI Readiness
+
+- [ ] **DSGN-01**: Figma design system file structured with proper variables (colors, typography, spacing) so the Claude-for-Figma plugin can reference them when generating designs
+- [ ] **DSGN-02**: Figma components organized with proper naming, variants, and auto-layout so the plugin can compose them into new page designs
+- [ ] **DSGN-03**: Code Connect mappings established between Figma components and @metafore/ui React components — plugin-generated designs are immediately implementable in code
+- [ ] **DSGN-04**: Design system rules configured for the Claude-for-Figma plugin to enforce brand consistency in generated designs
+
 ## v2 Requirements
 
 Deferred to future release. Tracked but not in current roadmap.
@@ -85,21 +92,25 @@ Deferred to future release. Tracked but not in current roadmap.
 | COMP-03 | Phase 4 | Pending |
 | COMP-04 | Phase 4 | Pending |
 | COMP-05 | Phase 4 | Pending |
-| COMP-06 | Phase 5 | Pending |
-| RESP-01 | Phase 5 | Pending |
-| RESP-02 | Phase 5 | Pending |
-| DEPL-01 | Phase 6 | Pending |
-| DEPL-02 | Phase 6 | Pending |
+| COMP-06 | Phase 6 | Pending |
+| RESP-01 | Phase 6 | Pending |
+| RESP-02 | Phase 6 | Pending |
+| DEPL-01 | Phase 7 | Pending |
+| DEPL-02 | Phase 7 | Pending |
 | STRC-01 | Phase 1 | Pending |
 | STRC-02 | Phase 1 | Pending |
 | STRC-03 | Phase 3 | Pending |
 | STRC-04 | Phase 1 | Pending |
+| DSGN-01 | Phase 5 | Pending |
+| DSGN-02 | Phase 5 | Pending |
+| DSGN-03 | Phase 5 | Pending |
+| DSGN-04 | Phase 5 | Pending |
 
 **Coverage:**
-- v1 requirements: 20 total
-- Mapped to phases: 20
+- v1 requirements: 24 total
+- Mapped to phases: 24
 - Unmapped: 0 (100% coverage)
 
 ---
 *Requirements defined: 2026-02-24*
-*Last updated: 2026-02-24 after roadmap creation*
+*Last updated: 2026-02-24 after requirements update (added DSGN-01 through DSGN-04)*
