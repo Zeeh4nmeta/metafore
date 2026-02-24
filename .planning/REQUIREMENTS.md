@@ -37,8 +37,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Project Structure
 
-- [ ] **STRC-01**: Simple shared repo structure with `/packages/ui` (design system) and `/apps/[project]` (demo apps)
-- [ ] **STRC-02**: Design system importable by any app in the repo via path aliases
+- [x] **STRC-01**: Simple shared repo structure with `/packages/ui` (design system) and `/apps/[project]` (demo apps)
+- [x] **STRC-02**: Design system importable by any app in the repo via path aliases
 - [ ] **STRC-03**: New demo projects can be scaffolded quickly using shared components
 - [ ] **STRC-04**: Project hosted on GitHub as a remote repository
 
@@ -97,8 +97,8 @@ Deferred to future release. Tracked but not in current roadmap.
 | RESP-02 | Phase 6 | Pending |
 | DEPL-01 | Phase 7 | Pending |
 | DEPL-02 | Phase 7 | Pending |
-| STRC-01 | Phase 1 | Pending |
-| STRC-02 | Phase 1 | Pending |
+| STRC-01 | Phase 1 | Complete |
+| STRC-02 | Phase 1 | Complete |
 | STRC-03 | Phase 3 | Pending |
 | STRC-04 | Phase 1 | Pending |
 | DSGN-01 | Phase 5 | Pending |
